@@ -1,0 +1,35 @@
+OplusPower (欧加电池管家) License
+Copyright (c) 2026 dkgks. All Rights Reserved.
+
+1. Grant of Personal Use
+   You are granted a free, non-exclusive, non-transferable, revocable license
+   to download, install, and use the official compiled releases of OplusPower
+   solely for personal, non-commercial use on devices you own or control.
+
+2. Restrictions
+   Without prior written permission from the author (dkgks), you may NOT:
+   - Use, bundle, sell, resell, rent, or distribute OplusPower (in whole or in
+     part) for any commercial purpose, paid group, or monetization;
+   - Repackage, modify, tamper with, or redistribute OplusPower builds;
+   - Remove, alter, or obscure any copyright, author, or attribution notices;
+   - Claim authorship or misrepresent unofficial builds as official releases.
+
+3. Sharing
+   You may freely share links to the official release repository:
+   https://github.com/dkgks/OplusPower
+
+4. Disclaimer of Warranty
+   THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM
+   THE USE OF OR INABILITY TO USE THIS SOFTWARE.
+
+5. Third-Party Open-Source Notices
+   Official OplusPower builds include the following open-source libraries,
+   which remain governed by their respective licenses:
+   - libc (MIT OR Apache-2.0) — https://github.com/rust-lang/libc
+   - rusqlite (MIT) — https://github.com/rusqlite/rusqlite
+   - serde / serde_json (MIT OR Apache-2.0) — https://github.com/serde-rs/serde
+   - thiserror (MIT OR Apache-2.0) — https://github.com/dtolnay/thiserror
+   - preact (MIT) — https://github.com/preactjs/preact
