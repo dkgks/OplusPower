@@ -7,6 +7,12 @@
 
 ---
 
+## 界面预览
+
+| 实时监控 | 流体云显示 | 电池健康度 | 保护与深放解容 |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/monitor.png" width="190" alt="实时监控" /> | <img src="docs/screenshots/fluid_cloud.png" width="190" alt="流体云显示" /> | <img src="docs/screenshots/health.png" width="190" alt="电池健康度" /> | <img src="docs/screenshots/ddrc.png" width="190" alt="保护与深放解容" /> |
+
 ## 主要功能
 
 - **实时功率监控**：双电芯电压/电流高精度监测、功率与温度实时曲线、常见快充协议识别、充放电统计。
